@@ -1,0 +1,13 @@
+.claude/
+.vscode/
+.idea/
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp
+node_modules/
+dist/
+build/
+coverage/
+LLM_SQL_Assistant_Architectures.md
